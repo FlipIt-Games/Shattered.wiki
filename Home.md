@@ -1,1 +1,1 @@
-Welcome to the Shattered wiki!
+Hi this is the documentation!
