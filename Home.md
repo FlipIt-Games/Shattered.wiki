@@ -1,2 +1,2 @@
 Hi this is the documentation!
-[See Page1](Page1)
+[See Page1](File1)
